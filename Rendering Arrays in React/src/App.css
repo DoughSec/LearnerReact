@@ -1,0 +1,56 @@
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.learners-list {
+  display: grid;
+  gap: 20px;
+}
+
+.learner-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.learner-card h2 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.bio {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.scores-section h3 {
+  margin: 15px 0 10px 0;
+}
+
+.scores-list {
+  display: grid;
+  gap: 8px;
+}
+
+.score-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.date {
+  font-weight: bold;
+  color: #555;
+}
+
+.score-value {
+  color: #0066cc;
+  font-weight: bold;
+}
